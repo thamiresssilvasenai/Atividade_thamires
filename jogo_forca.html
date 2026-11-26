@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="jogo_forca.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+
+        <header class="cabecalho">
+            <span class="etiqueta">DESAFIO DE PALAVRAS</span>
+            <h1>JOGO DA <span>FORCA</span></h1>
+            <p class="descricao">
+                Descubra a palavra antes que suas vidas acabem!
+            </p>
+        </header>
+
+        <section class="jogo">
+
+            <div class="area-boneco">
+                <canvas id="forca" width="300" height="300"></canvas>
+            </div>
+
+            <div class="painel">
+                <h2>Qual é a palavra?</h2>
+
+                <p id="palavra" class="palavra"></p>
+
+                <div class="informacoes">
+                    <div class="info-card">
+                        <span class="info-titulo">Vidas restantes</span>
+                        <strong id="vidas">6</strong>
+                    </div>
+
+                    <div class="info-card info-erros">
+                        <span class="info-titulo">Letras erradas</span>
+                        <strong id="erros">Nenhuma</strong>
+                    </div>
+                </div>
+
+                <label for="letra">Digite uma letra</label>
+
+                <div class="entrada">
+                    <input
+                        type="text"
+                        id="letra"
+                        maxlength="1"
+                        placeholder="A"
+                        autocomplete="off"
+                        autocapitalize="characters"
+                    >
+
+                    <button id="enviar" type="button">
+                        Enviar letra
+                    </button>
+                </div>
+
+                <p id="mensagem" role="status"></p>
+
+                <button id="reiniciar" class="reiniciar" type="button">
+                    ↻ Reiniciar jogo
+                </button>
+            </div>
+
+        </section>
+
+        <footer>
+            Escolha uma letra e tente descobrir a palavra!
+        </footer>
+
+    </main>
+</body>
+</html>
